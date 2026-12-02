@@ -10,6 +10,6 @@
     "api": "node server.js",
     "test": "mocha test_calculator.js",
     "coverage": "c8 mocha test_calculator.js",
-    "start": "node borrowingCalculator.js"
+    "start": "node src/cli.js"
   }
 }
