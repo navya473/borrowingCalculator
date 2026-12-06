@@ -17,13 +17,31 @@ The application collects financial inputs from the command line, fetches tax and
 - `server.md` — API documentation for authentication, query parameters, responses, and error codes.
 - `test_calculator.js` — Unit test suite covering input parsing, API handling, calculations, and repayment edge cases.
 
-## Running the App
+## Prerequisites
+- Node.js 
 
-### 1. Start the Calculation API Server
-In one terminal, start the local API server before running the calculator CLI (check `package.json` scripts or your server file, e.g., `node server.js` or `npm run server`).
+## Setup & Running the App
 
-### 2. Run the CLI
-In a second terminal, run the calculator using either `npm start` (if configured in `package.json`) or `node src/cli.js` directly:
+1. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-```bash
-npm start
+2. Start the Calculation API Server
+    In one terminal, start the local API server:
+
+    ```bash
+    node server.js
+    ```
+
+3. Run the CLI
+    In a second terminal, run the calculator:
+
+    ```bash
+    npm start
+    ```
+
+4. Running Tests
+    ```bash
+    npm test
+    ```
