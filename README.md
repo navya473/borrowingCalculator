@@ -1,5 +1,5 @@
 # Borrowing Calculator
-A command-line borrowing power and repayment calculator built with Node.js ES modules.
+A command-line borrowing power and repayment calculator built with Node.js.
 
 ## Overview
 
